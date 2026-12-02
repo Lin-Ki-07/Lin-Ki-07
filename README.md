@@ -6,7 +6,7 @@
 
 <p align="center">
   把想法做成可以使用的作品。<br />
-  探索 AI Agent、AI 协作开发，以及有趣的个人网页。
+  探索 AI Agent、AI 协作开发，以及其他有趣的内容。
 </p>
 
 <p align="center">
