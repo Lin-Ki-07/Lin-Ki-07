@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <code>AI AGENTS</code> &nbsp; / &nbsp; <code>DEV TOOLS</code> &nbsp; / &nbsp; <code>WEB EXPERIMENTS</code>
+  <code>AI AGENTS</code> &nbsp; / &nbsp; <code>DEV TOOLS</code> &nbsp; / &nbsp; <code>something interesting</code>
 </p>
 
 ---
