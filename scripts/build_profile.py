@@ -58,7 +58,7 @@ for i in range(12):
         for yy in range(90,360,24): d.rectangle((xx,yy,xx+1,yy+1),fill='#3b3b39')
     pixel_text(d,'LIN-KI-07',42,118,12)
     d.text((42,232),'IDEAS INTO WORKING THINGS.',font=font(25),fill=FG)
-    d.text((42,277),'AI AGENTS  /  DEV TOOLS  /  WEB',font=font(19),fill=GRAY)
+    d.text((42,277),'AI AGENTS  /  DEV TOOLS  /  ...',font=font(19),fill=GRAY)
     d.text((42,342),'> building, learning, iterating',font=font(18),fill=FG)
     if i<7: d.rectangle((399,345,408,362),fill=FG)
     robot(d,969,109,7,blink=i==9)
